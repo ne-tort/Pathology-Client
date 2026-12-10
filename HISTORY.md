@@ -1,5 +1,11 @@
 # Pathology — release history
 
+## v4.3.51 — 2026-12-10
+
+- make failover/fragment chains selectable and per-user safe
+
+[GitHub](https://github.com/ne-tort/Pathology-Client/releases/tag/v4.3.51)
+
 ## v4.3.49 — 2026-11-22
 
 - deliver the l3router mesh to client subscriptions
